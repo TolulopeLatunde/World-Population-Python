@@ -1,15 +1,14 @@
 # World-Population-Python
 
-This repository contains queries used to perform Exploratory Data Analysis (EDA) on the World Population dataset in Jupyter Notebook (Python). The analysis includes various statistical and descriptive techniques such as calculating sums, maximums, minimums, percentiles, and variations, as well as correlation, ranking, and plotting results from the data.
+Reproducible continent-level population totals and weighted growth from the existing historical 1970–2022 CSV. Country codes are validated for uniqueness and populations for non-negativity. Growth is calculated from aggregate populations, not averaged country percentages. Historical snapshot only; source provenance and coverage remain unverified.
 
-Files:
-  1. Exploratory Data Analysis.ipynb
-  2. world_population.csv
-  3. Continent vs Population graph
-  4. Population data box graph
-  5. Population data graph
-  6. Population vs Continent graph
-  7. Population_Correlation graph
+## Reproduce
 
+Requires Python 3.12; no external dependencies.
 
+```sh
+python analyse.py
+python -m unittest discover -s tests
+```
 
+Automated checks run on GitHub Actions. Original exploratory assets are retained.
