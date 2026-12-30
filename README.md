@@ -1,8 +1,8 @@
-# World-Population-Python
+# Population change by continent
 
-Reproducible continent-level population totals and weighted growth from the existing historical 1970–2022 CSV. Country codes are validated for uniqueness and populations for non-negativity. Growth is calculated from aggregate populations, not averaged country percentages. Historical snapshot only; source provenance and coverage remain unverified.
+I used a historical 1970–2022 CSV to calculate population totals and growth by continent. The script checks for duplicate country codes and negative populations, then calculates growth from the combined population at each endpoint. Source provenance and coverage need verification.
 
-## Reproduce
+## Run the analysis
 
 Requires Python 3.12; no external dependencies.
 
@@ -11,7 +11,7 @@ python analyse.py
 python -m unittest discover -s tests
 ```
 
-Automated checks run on GitHub Actions. Original exploratory assets are retained.
+GitHub Actions runs the same checks.
 
 ## Missing data
-Growth and endpoint totals use matched complete country records only. Incomplete records are excluded from both endpoints and counted by continent; totals therefore represent covered countries, not necessarily the entire continent. Missing values are never replaced with zero.
+I use the same countries at both endpoints. A country missing either value is counted as excluded, so the totals describe the countries with complete records. Missing values stay missing.
